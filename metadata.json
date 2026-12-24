@@ -1,0 +1,6 @@
+{
+  "name": "Cannoncraft",
+  "description": "Interactive Minecraft Java 26+ repeatable TNT cannon datapack generator with live ballistic simulation and ZIP export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
